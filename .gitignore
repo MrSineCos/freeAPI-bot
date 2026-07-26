@@ -1,0 +1,9 @@
+# Python virtual environment
+.venv/
+
+# Browser profile chứa session/cookie đăng nhập — KHÔNG commit
+gemini_profile/
+
+# Python cache
+__pycache__/
+*.py[cod]
